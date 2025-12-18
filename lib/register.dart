@@ -15,7 +15,7 @@ class _myregisterState extends State<myregister> {
               image:  AssetImage('assets/pic.jpg'), fit:  BoxFit.cover)),
       child: Scaffold(
         appBar: AppBar(
-          backgroundColor: Colors.purple,
+          backgroundColor: Colors.deepPurple,
           foregroundColor: Colors.white,
           title: const Text('Back'),
         ),

@@ -17,7 +17,7 @@ class _forgetState extends State<forget> {
               image:  AssetImage('assets/.jpg'), fit:  BoxFit.cover)),
       child: Scaffold(
         appBar: AppBar(
-          backgroundColor: Colors.purple,
+          backgroundColor: Colors.deepPurple,
           foregroundColor: Colors.white,
           title: const Text('Back'),
         ),
@@ -26,11 +26,21 @@ class _forgetState extends State<forget> {
         body: Stack(
           children: [
             Container(
-                padding: EdgeInsets.only(left: 60, top: 90),
-                child: Text('DigiLocker',style: TextStyle(
-                    color: Colors.black,
-                    fontSize: 60
+                padding: EdgeInsets.only(left: 50, top: 40),
+                child: Text('Study Material',style: TextStyle(
+                    fontFamily: 'FontMain',
+                    color: Colors.deepPurple,
+                    fontSize: 40,
+                    fontWeight: FontWeight.w300
                 ))
+            ),
+            Container(
+              padding: const EdgeInsets.only(left: 100, top: 95),
+              child: Icon(
+                Icons.school,
+                color: Colors.deepPurple,
+                size: 150,
+              ),
             ),
             SingleChildScrollView(
               child: Container(
@@ -43,12 +53,20 @@ class _forgetState extends State<forget> {
                         decoration: InputDecoration(
                             fillColor: Colors.grey.shade100,
                             filled: true,
+                            hintText: 'Email',
+                            border: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(10))),
+                      ),
+                      SizedBox(height: 20),
+                      TextField(
+                        decoration: InputDecoration(
+                            fillColor: Colors.grey.shade100,
+                            filled: true,
                             hintText: 'Old Password',
                             border: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(10))),
                       ),
-                      SizedBox(
-                          height: 30),
+                      SizedBox(height: 20),
                       TextField(
                         obscureText: true,
                         decoration: InputDecoration(fillColor: Colors.grey.shade100,

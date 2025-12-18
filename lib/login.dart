@@ -16,29 +16,47 @@ class _LoginState extends State<Login> {
     return Container(
       decoration: const BoxDecoration(
         image: DecorationImage(
-          // ✅ Use a real image here
+
           image: AssetImage('assets/background.jpg'),
           fit: BoxFit.cover,
         ),
       ),
       child: Scaffold(
+        appBar: AppBar(
+          centerTitle: true,
+          backgroundColor: Colors.deepPurple,
+          foregroundColor: Colors.white,
+        ),
         backgroundColor: Colors.transparent,
         body: Stack(
           children: [
-            // ✅ Title
             Container(
-              padding: const EdgeInsets.only(left: 60, top: 90),
-              child: const Text(
-                'DigiLocker',
-                style: TextStyle(
-                  color: Colors.black,
-                  fontSize: 60,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
+              padding: const EdgeInsets.only( top: 30),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: const [
+                  SizedBox(width: 10),
+                  Text(
+                    'Study Material',
+                    style: TextStyle(
+                      fontFamily: 'FontMain',
+                      color: Colors.deepPurple,
+                      fontSize: 40,
+                      fontWeight: FontWeight.w300,
+                    ),
+                  ),
+                ],
+              )
             ),
 
-            // ✅ Form section
+            Container(
+              padding: const EdgeInsets.only(left: 100, top: 95),
+              child: Icon(
+                Icons.school,
+                color: Colors.deepPurple,
+                size: 150,
+              ),
+            ),
             SingleChildScrollView(
               child: Container(
                 padding: EdgeInsets.only(
@@ -59,7 +77,7 @@ class _LoginState extends State<Login> {
                         ),
                       ),
                     ),
-                    const SizedBox(height: 30),
+                    const SizedBox(height: 20),
 
                     // Password field
                     TextField(
@@ -106,25 +124,11 @@ class _LoginState extends State<Login> {
                             child: const Text('Login'),
                           ),
                         ),
-                        // const SizedBox(width: 10),
-                        // // CircleAvatar(
-                        // //   backgroundColor: Colors.grey,
-                        // //   // child: IconButton(
-                        // //   //   icon: const Icon(Icons.arrow_forward),
-                        // //   //   onPressed: () {
-                        // //   //     Navigator.push(
-                        // //   //       context,
-                        // //   //       MaterialPageRoute(
-                        // //   //         builder: (context) => const dashboard(),
-                        // //   //       ),
-                        // //   //     );
-                        // //   //   },
-                        // //   // ),
-                        // // ),
+                        const SizedBox(width: 10),
                       ],
                     ),
 
-                    const SizedBox(height: 100),
+                    const SizedBox(height: 130),
 
                     // ✅ Signup and Forgot password
                     Row(
